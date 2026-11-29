@@ -1,0 +1,18 @@
+{
+  "name": "verihire-offer-integrity",
+  "version": "1.0.0",
+  "description": "VeriHire — Autonomous Offer Integrity & Anti-Fraud Recruitment Portal (Zero-dependency ES2022)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "test": "node test.js",
+    "lint": "node scripts/lint.js",
+    "verify": "node scripts/lint.js && node test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

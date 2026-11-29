@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VeriHire — Autonomous Offer Integrity &amp; Anti-Fraud Recruitment Portal</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="sr-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="brand-cluster">
+        <div class="brand-emblem" aria-hidden="true">VH</div>
+        <div>
+          <h1 class="brand-title">VeriHire <span class="brand-tag">Cyber-Trust v1.0</span></h1>
+          <p class="brand-sub">Autonomous Offer Integrity &amp; Anti-Fraud Recruitment Portal</p>
+        </div>
+      </div>
+
+      <div class="telemetry-bar" aria-label="Security Telemetry">
+        <span id="telemetry-ledger" class="telemetry-pill pill-ok">Ledger: Verified</span>
+        <span id="telemetry-vault" class="telemetry-pill pill-muted">RAM Vault: Local</span>
+        <span id="telemetry-cache" class="telemetry-pill pill-muted">LRU: 0%</span>
+        <span id="telemetry-listeners" class="telemetry-pill pill-muted">Listeners: 0</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btn-open-vault" type="button" class="btn btn-outline">
+          AI Vault (RAM)
+        </button>
+        <button id="btn-theme-toggle" type="button" class="btn btn-outline" aria-pressed="true">
+          Light Mode
+        </button>
+        <button id="btn-reset-demo" type="button" class="btn btn-ghost">
+          Reset Seed
+        </button>
+      </div>
+    </div>
+
+    <nav class="module-nav" aria-label="VeriHire Primary Modules">
+      <div id="module-tablist" class="tablist" role="tablist" aria-label="Security Modules">
+        <button id="tab-vault" type="button" role="tab" class="tab-btn" data-view="vault" aria-selected="true" tabindex="0">
+          1. Career Vault &amp; Passport
+        </button>
+        <button id="tab-employer" type="button" role="tab" class="tab-btn" data-view="employer" aria-selected="false" tabindex="-1">
+          2. Employer Trust Portal
+        </button>
+        <button id="tab-forensics" type="button" role="tab" class="tab-btn" data-view="forensics" aria-selected="false" tabindex="-1">
+          3. AI Forensics &amp; Collision
+        </button>
+        <button id="tab-intelligence" type="button" role="tab" class="tab-btn" data-view="intelligence" aria-selected="false" tabindex="-1">
+          4. Placement Intelligence
+        </button>
+        <button id="tab-fraud" type="button" role="tab" class="tab-btn" data-view="fraud" aria-selected="false" tabindex="-1">
+          5. Fraud &amp; Whistleblower
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section id="kpi-strip" class="kpi-strip" aria-label="Ecosystem Trust Metrics"></section>
+
+  <main id="main-content" class="main-shell" tabindex="-1">
+    <div id="view-root" role="tabpanel" aria-live="off"></div>
+  </main>
+
+  <footer class="app-footer" role="contentinfo">
+    <p>
+      <strong>VeriHire Security Architecture:</strong> Zero NPM Runtime Dependencies &middot; ES2022 Native Modules &middot;
+      Ephemeral RAM-Only Key Vault &middot; mXSS &amp; DOM Clobbering Sanitizer &middot; SHA-256 Hash-Chained Audit Ledger
+    </p>
+  </footer>
+
+  <dialog id="vault-modal" class="modal-dialog" aria-labelledby="vault-modal-title">
+    <form method="dialog" id="vault-modal-form" class="modal-card">
+      <div class="modal-header">
+        <h2 id="vault-modal-title">Ephemeral RAM-Only Gemini Key Vault</h2>
+        <button id="btn-close-vault" type="button" class="btn btn-ghost" aria-label="Close modal">Close</button>
+      </div>
+      <p class="muted-text">
+        Your API key is held exclusively inside an unserializable JavaScript closure in volatile RAM (<code>SESSION_VAULT</code>).
+        It is never persisted to <code>localStorage</code>, <code>sessionStorage</code>, or cookies, and evaporates immediately on reload.
+      </p>
+      <div class="field-group">
+        <label for="vault-key-input">Gemini API Key (Optional — Deterministic Forensic Engine runs 100% offline without a key)</label>
+        <input id="vault-key-input" type="password" autocomplete="off" spellcheck="false" placeholder="Paste Gemini API key (held in RAM only)">
+      </div>
+      <div id="vault-status-box" class="callout callout-info"></div>
+      <div class="modal-actions">
+        <button id="btn-arm-vault" type="button" class="btn btn-primary">Mount in RAM</button>
+        <button id="btn-clear-vault" type="button" class="btn btn-danger">Wipe from RAM</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
